@@ -1,0 +1,8 @@
+.env
+config/settings.py
+jupyter-env
+logs
+notes
+reports
+
+

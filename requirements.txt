@@ -1,0 +1,47 @@
+# =============================================================================
+# QTS (Quantitative Trading System) Dependencies
+# =============================================================================
+# Install with: pip install -r requirements.txt
+# =============================================================================
+
+
+
+# -----------------------------------------------------------------------------
+# Data Acquisition
+# -----------------------------------------------------------------------------
+yfinance>=0.2.36          # Yahoo Finance API wrapper (free daily data)
+pandas>=2.0.0             # Data manipulation and analysis
+numpy>=1.24.0             # Numerical computing
+
+
+
+# -----------------------------------------------------------------------------
+# Database
+# -----------------------------------------------------------------------------
+psycopg2-binary>=2.9.9    # PostgreSQL adapter (binary for easy install)
+sqlalchemy>=2.0.0         # SQL toolkit and ORM
+
+
+
+# -----------------------------------------------------------------------------
+# Utilities
+# -----------------------------------------------------------------------------
+python-dateutil>=2.8.2    # Date parsing and manipulation
+pytz>=2024.1              # Timezone handling
+requests>=2.31.0          # HTTP library (used by yfinance)
+
+
+
+# -----------------------------------------------------------------------------
+# Analysis & Statistics
+# -----------------------------------------------------------------------------
+scipy>=1.11.0             # Scientific computing (statistics, etc.)
+
+
+
+# -----------------------------------------------------------------------------
+# Development (optional, uncomment if needed)
+# -----------------------------------------------------------------------------
+# pytest>=7.4.0           # Testing framework
+# black>=23.0.0           # Code formatter
+# flake8>=6.0.0           # Linting
