@@ -1,8 +1,14 @@
 .env
-config/settings.py
 jupyter-env
 logs
 notes
 reports
 
+config/__pycache__
+config/settings.py
+data/__pycache__
+database/__pycache__
+indicators/__pycache__
+screeners/__pycache__
+scripts/run_daily_update.sh
 
